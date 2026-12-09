@@ -34,6 +34,12 @@ namespace ModernDotNET
             ZstandardCompressionDemo zstandardCompressionDemo = new ZstandardCompressionDemo();
             zstandardCompressionDemo.Run();
 
+            KeySelectorEqualityComparerDemo keySelectorEqualityComparerDemo = new KeySelectorEqualityComparerDemo();
+            keySelectorEqualityComparerDemo.Run();
+
+            GenericRandomIntegerDemo genericRandomIntegerDemo = new GenericRandomIntegerDemo();
+            genericRandomIntegerDemo.Run();
+
             Util.PrintDemoEnd("MainDemo");
         }
     }
