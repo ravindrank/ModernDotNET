@@ -43,6 +43,9 @@ namespace ModernDotNET
             MemoryStreamAdaptersDemo memoryStreamAdaptersDemo = new MemoryStreamAdaptersDemo();
             memoryStreamAdaptersDemo.Run();
 
+            StreamingJsonDemo streamingJsonDemo = new StreamingJsonDemo();
+            await streamingJsonDemo.RunAsync();
+
             Util.PrintDemoEnd("MainDemo");
         }
     }
