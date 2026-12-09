@@ -1,3 +1,9 @@
+// Streaming JSON & JSON Lines (JsonSerializer.SerializeAsyncEnumerable)
+// .NET 11 introduces JsonSerializer.SerializeAsyncEnumerable to serialize an IAsyncEnumerable<T> directly to a Stream or PipeWriter:
+// • topLevelValues: false(Default).Streams items as a single standard JSON array ([...]).
+// • topLevelValues: true.Streams items as JSON Lines(JSONL)—writing each object compactly on its own line separated by \n, ignoring WriteIndented
+// https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-11/libraries
+
 using System.Text;
 using System.Text.Json;
 

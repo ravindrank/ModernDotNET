@@ -46,6 +46,9 @@ namespace ModernDotNET
             StreamingJsonDemo streamingJsonDemo = new StreamingJsonDemo();
             await streamingJsonDemo.RunAsync();
 
+            JsonClosedHierarchyDemo jsonClosedHierarchyDemo = new JsonClosedHierarchyDemo();
+            jsonClosedHierarchyDemo.Run();
+
             Util.PrintDemoEnd("MainDemo");
         }
     }
