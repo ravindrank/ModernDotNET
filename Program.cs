@@ -40,6 +40,9 @@ namespace ModernDotNET
             GenericRandomIntegerDemo genericRandomIntegerDemo = new GenericRandomIntegerDemo();
             genericRandomIntegerDemo.Run();
 
+            MemoryStreamAdaptersDemo memoryStreamAdaptersDemo = new MemoryStreamAdaptersDemo();
+            memoryStreamAdaptersDemo.Run();
+
             Util.PrintDemoEnd("MainDemo");
         }
     }
