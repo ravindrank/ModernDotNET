@@ -28,6 +28,12 @@ namespace ModernDotNET
             EfCore11Demo efCore11Demo = new EfCore11Demo();
             await efCore11Demo.RunAsync();
 
+            EfCore11VectorSearchDemo efCore11VectorSearch = new EfCore11VectorSearchDemo();
+            efCore11VectorSearch.Run();
+
+            ZstandardCompressionDemo zstandardCompressionDemo = new ZstandardCompressionDemo();
+            zstandardCompressionDemo.Run();
+
             Util.PrintDemoEnd("MainDemo");
         }
     }
