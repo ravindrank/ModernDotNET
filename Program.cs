@@ -19,9 +19,6 @@ namespace ModernDotNET
             ExtensionIndexersDemo extensionIndexersDemo = new ExtensionIndexersDemo();
             extensionIndexersDemo.Run();
 
-            ClosedClassDemo closedClassDemo = new ClosedClassDemo();
-            closedClassDemo.Run();
-
             FullJoinDemo fullJoinDemo = new FullJoinDemo();
             fullJoinDemo.Run();
 
