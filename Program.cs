@@ -19,6 +19,9 @@ namespace ModernDotNET
             ExtensionIndexersDemo extensionIndexersDemo = new ExtensionIndexersDemo();
             extensionIndexersDemo.Run();
 
+            LabelledBreakContinueDemo labelledBreakContinueDemo = new LabelledBreakContinueDemo();
+            labelledBreakContinueDemo.Run();
+
             FullJoinDemo fullJoinDemo = new FullJoinDemo();
             fullJoinDemo.Run();
 

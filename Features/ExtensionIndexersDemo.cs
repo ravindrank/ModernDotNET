@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-// Extension Indexers
+﻿// Extension Indexers
 // Using C#'s extension block syntax, you can add indexers to types or interfaces you don't own
 // https://dev.to/georgekobaidze/c-15-unpacked-extension-indexers-or-how-to-teach-old-types-new-tricks-2epa
 

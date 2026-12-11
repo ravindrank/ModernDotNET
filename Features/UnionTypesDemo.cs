@@ -1,11 +1,8 @@
-﻿using Microsoft.VisualBasic;
-using System.Runtime.CompilerServices;
-
-namespace ModernDotNET.Features;
-
-// Union Types
+﻿// Union Types
 // Unions let a single type represent one of several unrelated types, with implicit
 // conversions and compiler-enforced exhaustive pattern matching:
+
+namespace ModernDotNET.Features;
 
 public class UnionTypesDemo : MainDemo
 {
@@ -38,5 +35,5 @@ public class UnionTypesDemo : MainDemo
 
         EndDemo();
     }
-
 }
+

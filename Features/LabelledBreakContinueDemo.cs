@@ -23,5 +23,7 @@ public class LabelledBreakContinueDemo:MainDemo
                     }
                 }
             }
+
+        EndDemo();
     }
 }

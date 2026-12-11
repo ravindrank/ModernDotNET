@@ -5,44 +5,42 @@
 // without needing a result selector
 // https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-11/libraries
 
-namespace ModernDotNET.LibraryAdditions
+namespace ModernDotNET.LibraryAdditions;
+internal class FullJoinDemo : MainDemo
 {
-    internal class FullJoinDemo : MainDemo
+    public new void Run()
     {
-        public new void Run()
-        {
-            var products = new List<(string Name, string? Category)>
-                {
-                    ("Laptop", "Electronics"),
-                    ("Desk Lamp", null)
-                };
-
-                            var categories = new List<(string Name, string Description)>
-                {
-                    ("Electronics", "Devices and gadgets"),
-                    ("Furniture", "Home and office")
-                };
-
-            // Full outer join: keeps unmatched rows on both sides
-            var fullJoined = products.FullJoin(
-                categories,
-                p => p.Category,
-                c => c.Name);
-
-            foreach (var (product, category) in fullJoined)
+        var products = new List<(string Name, string? Category)>
             {
-                Console.WriteLine($"{product.Name ?? "(none)"} -> {category.Description ?? "(none)"}");
-            }
-            // Output:
-            // Laptop -> Devices and gadgets
-            // Desk Lamp -> (none)
-            // (none) -> Home and office
+                ("Laptop", "Electronics"),
+                ("Desk Lamp", null)
+            };
 
-            // Tuple-returning inner Join (no resultSelector lambda required)
-            var innerJoined = products.Join(categories, p => p.Category, c => c.Name);
+                        var categories = new List<(string Name, string Description)>
+            {
+                ("Electronics", "Devices and gadgets"),
+                ("Furniture", "Home and office")
+            };
 
-            EndDemo();
+        // Full outer join: keeps unmatched rows on both sides
+        var fullJoined = products.FullJoin(
+            categories,
+            p => p.Category,
+            c => c.Name);
 
+        foreach (var (product, category) in fullJoined)
+        {
+            Console.WriteLine($"{product.Name ?? "(none)"} -> {category.Description ?? "(none)"}");
         }
+        // Output:
+        // Laptop -> Devices and gadgets
+        // Desk Lamp -> (none)
+        // (none) -> Home and office
+
+        // Tuple-returning inner Join (no resultSelector lambda required)
+        var innerJoined = products.Join(categories, p => p.Category, c => c.Name);
+
+        EndDemo();
+
     }
 }
